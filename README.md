@@ -15,7 +15,6 @@ I'm a 22-year-old **Master's student in Web Intelligence and Data Science** with
 ---
 
 ### 🛠️ Tech Stack & Tools
-*(Update or remove any badges below to match the tools you use most)*
 
 **Languages**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
