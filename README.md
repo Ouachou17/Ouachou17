@@ -1,52 +1,71 @@
-# Hi there, I'm Oussama Ouachou 👋
+# 👋 Hi, I'm Oussama Ouachou
 
-### Master's Student in Web Intelligence & Data Science | Aspiring Web & Mobile Developer
+### Master's Student in Web Intelligence & Data Science | Full-Stack & Mobile Developer
 
-I'm a 22-year-old **Master's student in Web Intelligence and Data Science** with a strong passion for programming and building clean, functional applications. I'm currently focused on mastering full-stack web and mobile development while exploring intelligent, data-driven solutions and keeping up with modern software engineering trends.
+I'm a software development enthusiast passionate about designing and building modern, scalable, and intelligent applications.
 
----
-
-### 🚀 About Me
-- 🎓 **Education:** Master's in Web Intelligence and Data Science
-- 💻 **Focus Areas:** Full-Stack Web Development, Mobile Apps, Web Intelligence, and Data Science
-- 🌱 **Currently Exploring:** Intelligent web systems, scalable backend architectures, and cross-platform mobile development
-- 🎯 **Goal:** Becoming a proficient web and mobile developer who builds impactful, data-driven products
+Currently pursuing a **Master's degree in Web Intelligence and Data Science**, with a Bachelor's background in **Artificial Intelligence and Cybersecurity**. I enjoy exploring new technologies, solving problems, and turning ideas into practical software solutions.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🚀 About Me
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**Frameworks & Libraries**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Tools & Databases**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Apidog](https://img.shields.io/badge/Apidog-F44336?style=for-the-badge&logo=apidog&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- 🎓 Master's student in **Web Intelligence & Data Science**
+- 💻 Interested in **Full-Stack Web & Mobile Development**
+- 🧠 Exploring **Artificial Intelligence, Machine Learning & Data Science**
+- 🔐 Background in **Cybersecurity**
+- 🌱 Constantly learning and experimenting with modern technologies
+- 🎯 Focused on building useful, scalable, and intelligent applications
 
 ---
 
-### 📫 Connect With Me
-- 📧 **Email:** [ouachou9@gmail.com](mailto:ouachou9@gmail.com)
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,php](https://skillicons.dev/icons?i=js,ts,python,java,php)" />
+\</p>
+
+### Frameworks & Libraries
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,reactnative,angular,vue,nodejs,express,laravel,django,tailwind](https://skillicons.dev/icons?i=react,reactnative,angular,vue,nodejs,express,laravel,django,tailwind)" /> \</p>
+
+### Databases & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,linux,postman,vscode,idea](https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,linux,postman,vscode,idea)" />
+\</p>
+
+### Other Technologies
+
+- **API Development:** REST APIs, Jakarta REST, Django REST Framework
+- **AI & Machine Learning:** Scikit-learn, Hugging Face, Transformers
+- **Cybersecurity:** Burp Suite, Web Security Fundamentals
 
 ---
 
-⭐️ *Always learning, building, and improving one commit at a time.*
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Ouachou17&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ouachou17\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ouachou17&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ouachou17\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Ouachou17&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ouachou17\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p>
+&#x20; \<a href="mailto\:ouachou9\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Ouachou17](https://github.com/Ouachou17)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>💡 Learning, building, and improving — one commit at a time.\</i>
+\</p>
