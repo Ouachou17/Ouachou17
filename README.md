@@ -24,17 +24,17 @@ Currently pursuing a **Master's degree in Web Intelligence and Data Science**, w
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,c" />
 </p>
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=react,reactnative,angular,vue,nodejs,express,laravel,django,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,angular,vue,nodejs,express,laravel,django,tailwind,bootstrap" />
 </p>
 
 ### Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,linux,postman,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,linux,postman,vscode,idea,burpsuite" />
 </p>
 
 ### Other Technologies
