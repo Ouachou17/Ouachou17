@@ -34,8 +34,8 @@ Currently pursuing a **Master's degree in Web Intelligence and Data Science**, w
 
 ### Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,linux,postman,vscode,idea" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" style="height=100px" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,linux,postman,vscode,idea" />
+  <img height="185" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" style="height=100px" />
 </p>
 
 ### Other Technologies
