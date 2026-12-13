@@ -34,7 +34,7 @@ Currently pursuing a **Master's degree in Web Intelligence and Data Science**, w
 
 ### Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,ubuntu,kali,androidstudio,git,figma,github,linux,postman,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,ubuntu,kali,androidstudio,git,figma,github,linux,postman,vscode,idea,bash,eclipse" />
 </p>
 
 ### Other Technologies
