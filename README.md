@@ -42,7 +42,7 @@ Currently pursuing a **Master's degree in Web Intelligence and Data Science**, w
 
 - **Backend:** REST APIs, Jakarta REST, Django REST Framework
 - **AI & Machine Learning:** Scikit-learn, Hugging Face, Transformers
-- **Cybersecurity:** Burp Suite, Web Security Fundamentals
+- **Cybersecurity:** Burp Suite, Web Security Fundamentals , Hashcat
 
 ---
 
